@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-Data%20Analyst%20%2F%20Full%20Stack%20Developer-7dd3fc?style=for-the-badge&labelColor=0a2a3a&color=0d3347" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-Data%20Analyst%20%2F%20%20%20-7dd3fc?style=for-the-badge&labelColor=0a2a3a&color=0d3347" alt="Open to Work" />
 </div>
 <br/>
 <div align="center">
@@ -30,10 +30,10 @@
 
 ```typescript
 const vaibhav = {
-  title:  "Data Analyst  (+ Full Stack Developer)",
+  title:  "Data Analyst",
   analytics: {
     languages: ["Python", "SQL (MySQL)"],
-    libraries: ["Pandas", "NumPy", "Jupyter Notebook"],
+    libraries: ["Pandas", "NumPy", "seaborn","Matplotlib"],
     bi:        ["Power BI", "DAX", "Excel"],
     skills:    ["Data Cleaning", "EDA", "KPI Design", "Dashboarding", "Data Storytelling"],
   },
