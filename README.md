@@ -1,16 +1,16 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a2a3a,60:0d3347,100:0d1117&height=240&section=header&text=Vaibhav%20Daspute&fontSize=58&fontColor=7dd3fc&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%94%20Application%20Developer&descAlignY=58&descSize=17&descColor=bae6fd" />
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3000&pause=1200&color=7dd3fc&center=true&vCenter=true&width=700&lines=Solo+Full+Stack+Developer;Built+production+SaaS+from+0+to+launch;React+%7C+Node.js+%7C+AWS+%7C+PostgreSQL;Open+to+full-time+developer+roles" alt="Typing SVG" />
+  <img width="100%" src="profile-banner.svg" alt="Vaibhav Daspute — Data Analyst" />
 </div>
+
 <div align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-Full%20Stack%20%2F%20Cloud%20Developer%20-7dd3fc?style=for-the-badge&labelColor=0a2a3a&color=0d3347" alt="Open to Work" />
+  <img src="profile-typing.svg" alt="Typing animation" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-Data%20Analyst%20%2F%20Full%20Stack%20Developer-7dd3fc?style=for-the-badge&labelColor=0a2a3a&color=0d3347" alt="Open to Work" />
 </div>
 <br/>
 <div align="center">
-  <a href="https://github.com/ddvaibhav">
-    <img src="https://komarev.com/ghpvc/?username=ddvaibhav&label=Profile+Views&color=7dd3fc&style=flat-square&labelColor=0a2a3a" />
-  </a>
-  &nbsp;
   <a href="https://github.com/ddvaibhav?tab=followers">
     <img src="https://img.shields.io/github/followers/ddvaibhav?label=Followers&style=flat-square&color=7dd3fc&labelColor=0a2a3a" />
   </a>
@@ -29,9 +29,15 @@
 <img align="right" alt="Coding" width="290" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
 
 ```typescript
-const sayedBaqar = {
-  title:    "Full Stack Developer (Solo Builder)",
-  stack:    {
+const vaibhav = {
+  title:  "Data Analyst  (+ Full Stack Developer)",
+  analytics: {
+    languages: ["Python", "SQL (MySQL)"],
+    libraries: ["Pandas", "NumPy", "Jupyter Notebook"],
+    bi:        ["Power BI", "DAX", "Excel"],
+    skills:    ["Data Cleaning", "EDA", "KPI Design", "Dashboarding", "Data Storytelling"],
+  },
+  fullStack: {
     frontend: ["React 18", "Vite", "Tailwind CSS", "Framer Motion", "GSAP", "Three.js"],
     backend:  ["Node.js", "Express", "Prisma", "BullMQ + Redis", "Socket.io"],
     cloud:    ["AWS Lambda", "DynamoDB", "Cognito", "KMS", "API Gateway"],
@@ -39,10 +45,10 @@ const sayedBaqar = {
     ai:       ["Google Gemini AI", "Anthropic Claude", "Pinecone RAG"],
     devops:   ["Docker", "GitHub Actions", "Railway", "Cloudflare Pages"],
   },
-  launched: ["syncmindai.live", "cloudrecords.live"],
+  launched:  ["syncmindai.live", "cloudrecords.live"],
   certified: "NPTEL Elite — Cloud IoT Edge ML · IIT Kanpur",
-  status:   "Final-year CS @ Amity University · Graduating July 2026",
-  openTo:   "Full-time developer roles — Lucknow · Pune · Chandigarh · Remote",
+  status:    "Computer Science · Amity University · 2026",
+  openTo:    "Data Analyst & Developer roles — Lucknow · Pune · Chandigarh · Remote",
 };
 ```
 
@@ -50,15 +56,37 @@ const sayedBaqar = {
 
 ---
 
-## 🚀 Featured Projects
-</div>
+## 📊 Data Analyst Toolkit
 
-</div>
+| Area | Tools |
+|---|---|
+| **Programming** | Python · SQL (MySQL) |
+| **Data Wrangling** | Pandas · NumPy · Jupyter Notebook |
+| **Visualisation / BI** | Power BI · DAX · Excel |
+| **Workflow** | CSV → Python cleaning → MySQL → Power BI dashboard |
+| **Practices** | Data Cleaning · Exploratory Analysis · KPI & Metric Design · Insight Reporting |
+
+---
+
+## 🚀 Featured Projects
+
+### 📈 Sales & Profit Performance Dashboard — *Data Analytics*
+> End-to-end analytics: Python → MySQL → Power BI
+
+- Cleaned retail sales data with **Pandas** and loaded it into **MySQL**
+- Built KPIs (Revenue 912K, Profit 722K, Margin 79.19%) and interactive **Power BI** dashboard with **DAX**
+- Analysed sales by category, gender and monthly / yearly trends
+
+📂 **Code →** [github.com/ddvaibhav](https://github.com/ddvaibhav) *(project repo link yethe taka)*
+
+---
+
+### 🧠 SyncMind AI — *Full Stack AI Platform*
 
 | Layer | Technology |
 |---|---|
 | **Frontend** | React 18 + Vite · Tailwind · Framer Motion · GSAP · Three.js · Zustand · TanStack Query v5 |
-| **Backend** | Node.js · Socket.io (real-time) · BullMQ + Redis (queue) · Prisma + PostgreSQL|
+| **Backend** | Node.js · Socket.io (real-time) · BullMQ + Redis (queue) · Prisma + PostgreSQL |
 | **AI/ML** | Google Gemini AI · Pinecone (vector search) · RAG pipeline |
 | **DevOps** | Docker Compose · GitHub Actions CI/CD · Cloudflare Pages · Railway |
 | **Quality** | Jest · 46 test cases · High coverage |
@@ -70,13 +98,13 @@ const sayedBaqar = {
 ### ☁️ CloudRecords — *Serverless Multi-Tenant DBMS*
 > Production-grade · Serverless-first · Zero cold-start architecture
 
-</div>
-
 | Layer | Technology |
 |---|---|
 | **Frontend** | React.js · Tailwind CSS · Cloudflare Pages |
 | **Backend** | AWS Lambda · API Gateway · Serverless architecture |
 | **Auth & Security** | AWS Cognito · KMS (envelope encryption) · Multi-tenant isolation |
 | **Database** | DynamoDB · Single-table design · Partition-key scoped access |
+
+🌐 **Live →** [cloudrecords.live](https://cloudrecords.live)
 
 ---
