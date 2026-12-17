@@ -108,9 +108,3 @@ const vaibhav = {
 🌐 **Live →** [cloudrecords.live](https://cloudrecords.live)
 
 ---
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ddvaibhav/ddvaibhav/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
-</div>
