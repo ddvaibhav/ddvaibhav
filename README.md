@@ -1,110 +1,127 @@
 <div align="center">
-  <img width="100%" src="profile-banner.svg" alt="Vaibhav Daspute — Data Analyst" />
+  <img width="100%" src="profile-banner.svg" alt="Vaibhav Daspute - Data Analyst" />
 </div>
 
-<div align="center">
-  <img src="profile-typing.svg" alt="Typing animation" />
-</div>
+<h1 align="center">Hi, I'm Vaibhav Daspute 👋</h1>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-Data%20Analyst%20%2F%20%20%20-7dd3fc?style=for-the-badge&labelColor=0a2a3a&color=0d3347" alt="Open to Work" />
-</div>
-<br/>
-<div align="center">
-  <a href="https://github.com/ddvaibhav?tab=followers">
-    <img src="https://img.shields.io/github/followers/ddvaibhav?label=Followers&style=flat-square&color=7dd3fc&labelColor=0a2a3a" />
+<p align="center">
+  <strong>Data Analyst &amp; Full-Stack Developer</strong><br/>
+  Turning raw data into actionable insights and building reliable digital products.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ddvaibhav">
+    <img src="https://img.shields.io/badge/GitHub-ddvaibhav-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/vaibhav-daspute-1015ab277/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-7dd3fc?style=flat-square&logo=linkedin&logoColor=7dd3fc&labelColor=0a2a3a" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  &nbsp;
   <a href="mailto:vaibhavdaspute775@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vaibhavdaspute775%40gmail.com-7dd3fc?style=flat-square&logo=gmail&logoColor=7dd3fc&labelColor=0a2a3a" />
+    <img src="https://img.shields.io/badge/Email-Contact-7dd3fc?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</div>
+</p>
 
-## 🧑‍💻 Who I Am
-
-<img align="right" alt="Coding" width="290" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
-
-```typescript
-const vaibhav = {
-  title:  "Data Analyst",
-  analytics: {
-    languages: ["Python", "SQL (MySQL)"],
-    libraries: ["Pandas", "NumPy", "seaborn","Matplotlib"],
-    bi:        ["Power BI", "DAX", "Excel"],
-    skills:    ["Data Cleaning", "EDA", "KPI Design", "Dashboarding", "Data Storytelling"],
-  },
-  fullStack: {
-    frontend: ["React 18", "Vite", "Tailwind CSS", "Framer Motion", "GSAP", "Three.js"],
-    backend:  ["Node.js", "Express", "Prisma", "BullMQ + Redis", "Socket.io"],
-    cloud:    ["AWS Lambda", "DynamoDB", "Cognito", "KMS", "API Gateway"],
-    db:       ["PostgreSQL 16", "DynamoDB", "Pinecone (vector)"],
-    ai:       ["Google Gemini AI", "Anthropic Claude", "Pinecone RAG"],
-    devops:   ["Docker", "GitHub Actions", "Railway", "Cloudflare Pages"],
-  },
-  launched:  ["syncmindai.live", "cloudrecords.live"],
-  certified: "NPTEL Elite — Cloud IoT Edge ML · IIT Kanpur",
-  status:    "Computer Science · Amity University · 2026",
-  openTo:    "Data Analyst & Developer roles — Lucknow · Pune · Chandigarh · Remote",
-};
-```
-
-<br clear="right"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ddvaibhav&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://github.com/ddvaibhav?tab=followers">
+    <img src="https://img.shields.io/github/followers/ddvaibhav?label=Followers&style=flat&color=0e75b6" alt="GitHub followers" />
+  </a>
+</p>
 
 ---
 
-## 📊 Data Analyst Toolkit
+## About Me
 
-| Area | Tools |
-|---|---|
-| **Programming** | Python · SQL (MySQL) |
-| **Data Wrangling** | Pandas · NumPy · Jupyter Notebook |
-| **Visualisation / BI** | Power BI · DAX · Excel |
-| **Workflow** | CSV → Python cleaning → MySQL → Power BI dashboard |
-| **Practices** | Data Cleaning · Exploratory Analysis · KPI & Metric Design · Insight Reporting |
+- 🎓 B.Tech Computer Science student at **Amity University**, 2026
+- 📊 Data Analyst focused on **Python, SQL, Power BI, and Excel**
+- 🔍 Experienced with data cleaning, exploratory analysis, KPI design, dashboards, and data storytelling
+- 💻 Also develop full-stack applications with **React, Node.js, and modern databases**
+- ☁️ Interested in cloud computing, analytics engineering, and production-ready applications
+- 🌐 Open to **Data Analyst, BI, and Developer** opportunities in Lucknow, Pune, Chandigarh, or remotely
 
----
+## Data Analyst Toolkit
 
-## 🚀 Featured Projects
+| Category | Skills & Tools |
+| :--- | :--- |
+| Languages | Python, SQL, JavaScript |
+| Data Analysis | Pandas, NumPy, Jupyter Notebook, Exploratory Data Analysis |
+| Business Intelligence | Power BI, DAX, Excel, KPI Design |
+| Databases | MySQL, PostgreSQL, DynamoDB |
+| Visualization | Matplotlib, Seaborn, Power BI |
+| Core Skills | Data Cleaning, SQL Queries, Dashboarding, Insight Reporting |
 
-### 📈 Sales & Profit Performance Dashboard — *Data Analytics*
-> End-to-end analytics: Python → MySQL → Power BI
+## Full-Stack & Cloud Toolkit
 
-- Cleaned retail sales data with **Pandas** and loaded it into **MySQL**
-- Built KPIs (Revenue 912K, Profit 722K, Margin 79.19%) and interactive **Power BI** dashboard with **DAX**
-- Analysed sales by category, gender and monthly / yearly trends
-
-📂 **Code →** [github.com/ddvaibhav](https://github.com/ddvaibhav) *(project repo link yethe taka)*
-
----
-
-### 🧠 SyncMind AI — *Full Stack AI Platform*
-
-| Layer | Technology |
-|---|---|
-| **Frontend** | React 18 + Vite · Tailwind · Framer Motion · GSAP · Three.js · Zustand · TanStack Query v5 |
-| **Backend** | Node.js · Socket.io (real-time) · BullMQ + Redis (queue) · Prisma + PostgreSQL |
-| **AI/ML** | Google Gemini AI · Pinecone (vector search) · RAG pipeline |
-| **DevOps** | Docker Compose · GitHub Actions CI/CD · Cloudflare Pages · Railway |
-| **Quality** | Jest · 46 test cases · High coverage |
-
-🌐 **Live →** [syncmindai.live](https://syncmindai.live) &nbsp; | &nbsp; 📂 **Code →** [github.com/ddvaibhav/SyncMind-Ai](https://github.com/ddvaibhav/SyncMind-Ai)
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
 ---
 
-### ☁️ CloudRecords — *Serverless Multi-Tenant DBMS*
-> Production-grade · Serverless-first · Zero cold-start architecture
+## Featured Projects
 
-| Layer | Technology |
-|---|---|
-| **Frontend** | React.js · Tailwind CSS · Cloudflare Pages |
-| **Backend** | AWS Lambda · API Gateway · Serverless architecture |
-| **Auth & Security** | AWS Cognito · KMS (envelope encryption) · Multi-tenant isolation |
-| **Database** | DynamoDB · Single-table design · Partition-key scoped access |
+### 📈 Sales & Profit Power BI Dashboard
 
-🌐 **Live →** [cloudrecords.live](https://cloudrecords.live)
+An end-to-end retail sales analytics project using Python, SQL, and Power BI.
+
+- Cleaned and prepared raw sales data with **Pandas**
+- Used **MySQL** for structured storage and analysis
+- Designed KPIs, DAX measures, and an interactive Power BI dashboard
+- Analysed revenue, profit, category performance, customer segments, and trends
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ddvaibhav/Sales-Profit-Power-BI-Dashboard)
+
+### 🚗 EV Population Analytics
+
+Analytics project exploring 135K+ Washington State EV registrations using Python, SQL, and Power BI.
+
+- Performed data cleaning and exploratory analysis
+- Used SQL insights to identify ownership and adoption patterns
+- Built a dashboard to communicate vehicle trends clearly
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ddvaibhav/EV_Cars)
+
+### ⚙️ ML-Ops CI/CD Project
+
+A machine-learning project demonstrating CI/CD workflow concepts and automated model operations.
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ddvaibhav/ML-OPS-CICD-Project)
+
+### 📚 Other Applications
+
+- [Library Management System](https://github.com/ddvaibhav/Library_Management) — JavaScript application for library operations
+- [Portfolio Website](https://github.com/ddvaibhav/Vaibhav_Portfolio-1) — Personal developer portfolio
+- [Medical Management System](https://github.com/ddvaibhav/Medical-management-system-) — PHP-based management project
+- [Masale Webpage](https://github.com/ddvaibhav/masale-webpage) — EJS-based web project
 
 ---
+
+## GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ddvaibhav&show_icons=true&theme=transparent&hide_border=true&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ddvaibhav&layout=compact&theme=transparent&hide_border=true&title_color=7dd3fc&text_color=c9d1d9" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ddvaibhav&theme=transparent&hide_border=true&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub streak" />
+</p>
+
+---
+
+## Certification
+
+- **NPTEL Elite — Cloud, IoT, Edge and ML** — IIT Kanpur
+
+## Let's Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/vaibhav-daspute-1015ab277/)
+- 📧 [vaibhavdaspute775@gmail.com](mailto:vaibhavdaspute775@gmail.com)
+- 🌐 [GitHub](https://github.com/ddvaibhav)
