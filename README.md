@@ -106,12 +106,21 @@ A machine-learning project demonstrating CI/CD workflow concepts and automated m
 ## GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ddvaibhav&show_icons=true&theme=transparent&hide_border=true&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ddvaibhav&layout=compact&theme=transparent&hide_border=true&title_color=7dd3fc&text_color=c9d1d9" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ddvaibhav&show_icons=true&theme=tokyonight&hide_border=true&border_radius=16&bg_color=0D1117&title_color=58A6FF&icon_color=F778BA&text_color=C9D1D9" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ddvaibhav&layout=compact&theme=radical&hide_border=true&border_radius=16&bg_color=0D1117&title_color=FF6B81&text_color=C9D1D9" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ddvaibhav&theme=transparent&hide_border=true&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ddvaibhav&theme=synthwave&hide_border=true&border_radius=16&background=0D1117&ring=FF6B81&fire=FFB86C&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=C9D1D9" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ddvaibhav&theme=radical&utcOffset=5.5" alt="Coding activity by time" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ddvaibhav&theme=tokyonight" alt="Repositories per language" />
+</p>
+
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ddvaibhav&theme=react-dark&hide_border=true&area=true&custom_title=Vaibhav%27s%20Contribution%20Activity&color=58A6FF&line=F778BA&point=FFB86C&area_color=2F81F7" alt="GitHub contribution activity" />
 </p>
 
 ---
